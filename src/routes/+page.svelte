@@ -80,9 +80,9 @@
       <section>
          <header>Dans</header>
          <p>
-            reform 10 and ln 10 dan<br />
-            If I neglet stamia I will have beta dan<br />
-            Weakkkkkkkkkkkk!!!!!!!
+            reform beta and ln 11 dan<br />
+            <span class="line-through">Weakkkkkkkkkkkk!!!!!!!</span><br />
+            I feel good.
          </p>
       </section>
 
