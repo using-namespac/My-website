@@ -6,17 +6,13 @@
    <title>Usingnamespac</title>
    <meta name="description" content="Usingnamespac's Homepage" />
 </svelte:head>
-   <div class="m-auto p-4 max-w-2xl flex flex-col gap-20">
-      <header class="flex flex-col gap-4">
-         <div class="text-center">
-         不要再用白板在bilibili刷三角洲视频了！！！！！！！！！！
-         </div>
-
-<div class="h-2000"></div>
-
 
 <div class="m-auto p-4 max-w-2xl flex flex-col gap-12">
    <header class="flex flex-col gap-4">
+      <div class="text-center">
+         不要再用白板在bilibili刷三角洲视频了！！！！！！！！！！
+      </div>
+
       <div class="text-center">
          I am
          <span class="line-through">Usingnamespac</span>
