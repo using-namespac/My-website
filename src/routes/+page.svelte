@@ -120,27 +120,6 @@
 
 <div class="h-80"></div>
 
-<!--
-[*][heading]Collabs[/heading][box=]
-[size=100]2026 CWC AUST Roasters[/size]
-[imagemap]
-https://i.ibb.co/MxbkSDW5/7-F001733-D950-FDB61-BFA2-E698-AE6-AB09.png
-10 4 40 40 https://osu.ppy.sh/users/28754033/mania Ailias
-45 7 40 40 https://osu.ppy.sh/users/32153662 Namespac
-70 15 40 40 https://osu.ppy.sh/users/23420572/mania Wuyu2
-[/imagemap]
-[/box]
-
-[*][heading][size=85]My secret[/size][/heading]
-[*][b][heading][size=150]Connect me          [/size][size=85](I like making friends)[/size][/heading][/b]
-[box=]
-          QQ:3437671810
-          WeChat: 16655409607
-          BiliBili:[url=https://space.bilibili.com/497755025?spm_id_from=333.788.0.0]https://space.bilibili.com/497755025?spm_id_from=333.788.0.0[/url]
-[/box]
-[/list]
--->
-
 <style>
    main {
       & > section {
